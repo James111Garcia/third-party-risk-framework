@@ -1,0 +1,11 @@
+kri_id,name,unit,green_max,amber_max,type,why_it_matters
+K01,Tier 1 suppliers with an overdue review,%,5,15,Leading,Reviews not done on schedule mean risk changes go unnoticed
+K02,Open High-rated issues,count,2,5,Lagging,Volume of serious unresolved supplier risk
+K03,Overdue remediation actions,count,0,2,Leading,Shows whether problems are actually being fixed
+K04,Tier 1 suppliers without an exit plan,%,10,25,Leading,Required for material outsourcing (SS2/21 10.1)
+K05,Supplier SLA breaches this month,count,2,5,Lagging,Service quality problems that may signal deeper issues
+K06,Supplier security incidents affecting us (last 3 months),count,0,1,Lagging,Direct evidence of cyber and data risk materialising
+K07,Contracts expiring within 90 days,count,3,6,Leading,Renewals need risk review before they lapse
+K08,Expired contracts still in use,count,0,0,Leading,No enforceable protections for a live service
+K09,Tier 1 contracts missing a critical clause,count,0,1,Leading,"Gaps in audit, exit, continuity or regulator rights"
+K10,Assessed suppliers outside risk appetite,%,0,10,Lagging,Share of Tier 1-2 suppliers with escalated residual risk

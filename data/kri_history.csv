@@ -1,0 +1,121 @@
+month,kri_id,kri,value,rag
+2026-01,K01,Tier 1 suppliers with an overdue review,0.0,Green
+2026-02,K01,Tier 1 suppliers with an overdue review,0.0,Green
+2026-03,K01,Tier 1 suppliers with an overdue review,9.0,Amber
+2026-04,K01,Tier 1 suppliers with an overdue review,9.0,Amber
+2026-05,K01,Tier 1 suppliers with an overdue review,9.0,Amber
+2026-06,K01,Tier 1 suppliers with an overdue review,18.0,Red
+2026-07,K01,Tier 1 suppliers with an overdue review,18.0,Red
+2026-08,K01,Tier 1 suppliers with an overdue review,9.0,Amber
+2026-09,K01,Tier 1 suppliers with an overdue review,9.0,Amber
+2026-10,K01,Tier 1 suppliers with an overdue review,9.0,Amber
+2026-11,K01,Tier 1 suppliers with an overdue review,18.0,Red
+2026-12,K01,Tier 1 suppliers with an overdue review,9.0,Amber
+2026-01,K02,Open High-rated issues,3.0,Amber
+2026-02,K02,Open High-rated issues,3.0,Amber
+2026-03,K02,Open High-rated issues,3.0,Amber
+2026-04,K02,Open High-rated issues,4.0,Amber
+2026-05,K02,Open High-rated issues,4.0,Amber
+2026-06,K02,Open High-rated issues,4.0,Amber
+2026-07,K02,Open High-rated issues,5.0,Amber
+2026-08,K02,Open High-rated issues,6.0,Red
+2026-09,K02,Open High-rated issues,7.0,Red
+2026-10,K02,Open High-rated issues,8.0,Red
+2026-11,K02,Open High-rated issues,9.0,Red
+2026-12,K02,Open High-rated issues,9.0,Red
+2026-01,K03,Overdue remediation actions,0.0,Green
+2026-02,K03,Overdue remediation actions,0.0,Green
+2026-03,K03,Overdue remediation actions,1.0,Amber
+2026-04,K03,Overdue remediation actions,1.0,Amber
+2026-05,K03,Overdue remediation actions,1.0,Amber
+2026-06,K03,Overdue remediation actions,2.0,Amber
+2026-07,K03,Overdue remediation actions,2.0,Amber
+2026-08,K03,Overdue remediation actions,2.0,Amber
+2026-09,K03,Overdue remediation actions,3.0,Red
+2026-10,K03,Overdue remediation actions,3.0,Red
+2026-11,K03,Overdue remediation actions,4.0,Red
+2026-12,K03,Overdue remediation actions,4.0,Red
+2026-01,K04,Tier 1 suppliers without an exit plan,45.0,Red
+2026-02,K04,Tier 1 suppliers without an exit plan,45.0,Red
+2026-03,K04,Tier 1 suppliers without an exit plan,45.0,Red
+2026-04,K04,Tier 1 suppliers without an exit plan,45.0,Red
+2026-05,K04,Tier 1 suppliers without an exit plan,36.0,Red
+2026-06,K04,Tier 1 suppliers without an exit plan,36.0,Red
+2026-07,K04,Tier 1 suppliers without an exit plan,36.0,Red
+2026-08,K04,Tier 1 suppliers without an exit plan,36.0,Red
+2026-09,K04,Tier 1 suppliers without an exit plan,36.0,Red
+2026-10,K04,Tier 1 suppliers without an exit plan,36.0,Red
+2026-11,K04,Tier 1 suppliers without an exit plan,36.0,Red
+2026-12,K04,Tier 1 suppliers without an exit plan,36.0,Red
+2026-01,K05,Supplier SLA breaches this month,1.0,Green
+2026-02,K05,Supplier SLA breaches this month,2.0,Green
+2026-03,K05,Supplier SLA breaches this month,1.0,Green
+2026-04,K05,Supplier SLA breaches this month,3.0,Amber
+2026-05,K05,Supplier SLA breaches this month,2.0,Green
+2026-06,K05,Supplier SLA breaches this month,2.0,Green
+2026-07,K05,Supplier SLA breaches this month,1.0,Green
+2026-08,K05,Supplier SLA breaches this month,4.0,Amber
+2026-09,K05,Supplier SLA breaches this month,8.0,Red
+2026-10,K05,Supplier SLA breaches this month,5.0,Amber
+2026-11,K05,Supplier SLA breaches this month,3.0,Amber
+2026-12,K05,Supplier SLA breaches this month,2.0,Green
+2026-01,K06,Supplier security incidents affecting us (last 3 months),0.0,Green
+2026-02,K06,Supplier security incidents affecting us (last 3 months),0.0,Green
+2026-03,K06,Supplier security incidents affecting us (last 3 months),0.0,Green
+2026-04,K06,Supplier security incidents affecting us (last 3 months),0.0,Green
+2026-05,K06,Supplier security incidents affecting us (last 3 months),0.0,Green
+2026-06,K06,Supplier security incidents affecting us (last 3 months),1.0,Amber
+2026-07,K06,Supplier security incidents affecting us (last 3 months),1.0,Amber
+2026-08,K06,Supplier security incidents affecting us (last 3 months),1.0,Amber
+2026-09,K06,Supplier security incidents affecting us (last 3 months),2.0,Red
+2026-10,K06,Supplier security incidents affecting us (last 3 months),2.0,Red
+2026-11,K06,Supplier security incidents affecting us (last 3 months),2.0,Red
+2026-12,K06,Supplier security incidents affecting us (last 3 months),2.0,Red
+2026-01,K07,Contracts expiring within 90 days,2.0,Green
+2026-02,K07,Contracts expiring within 90 days,3.0,Green
+2026-03,K07,Contracts expiring within 90 days,2.0,Green
+2026-04,K07,Contracts expiring within 90 days,4.0,Amber
+2026-05,K07,Contracts expiring within 90 days,3.0,Green
+2026-06,K07,Contracts expiring within 90 days,5.0,Amber
+2026-07,K07,Contracts expiring within 90 days,3.0,Green
+2026-08,K07,Contracts expiring within 90 days,2.0,Green
+2026-09,K07,Contracts expiring within 90 days,4.0,Amber
+2026-10,K07,Contracts expiring within 90 days,6.0,Amber
+2026-11,K07,Contracts expiring within 90 days,8.0,Red
+2026-12,K07,Contracts expiring within 90 days,9.0,Red
+2026-01,K08,Expired contracts still in use,0.0,Green
+2026-02,K08,Expired contracts still in use,0.0,Green
+2026-03,K08,Expired contracts still in use,0.0,Green
+2026-04,K08,Expired contracts still in use,0.0,Green
+2026-05,K08,Expired contracts still in use,0.0,Green
+2026-06,K08,Expired contracts still in use,0.0,Green
+2026-07,K08,Expired contracts still in use,1.0,Red
+2026-08,K08,Expired contracts still in use,1.0,Red
+2026-09,K08,Expired contracts still in use,1.0,Red
+2026-10,K08,Expired contracts still in use,1.0,Red
+2026-11,K08,Expired contracts still in use,1.0,Red
+2026-12,K08,Expired contracts still in use,1.0,Red
+2026-01,K09,Tier 1 contracts missing a critical clause,3.0,Red
+2026-02,K09,Tier 1 contracts missing a critical clause,3.0,Red
+2026-03,K09,Tier 1 contracts missing a critical clause,3.0,Red
+2026-04,K09,Tier 1 contracts missing a critical clause,3.0,Red
+2026-05,K09,Tier 1 contracts missing a critical clause,3.0,Red
+2026-06,K09,Tier 1 contracts missing a critical clause,2.0,Red
+2026-07,K09,Tier 1 contracts missing a critical clause,2.0,Red
+2026-08,K09,Tier 1 contracts missing a critical clause,2.0,Red
+2026-09,K09,Tier 1 contracts missing a critical clause,2.0,Red
+2026-10,K09,Tier 1 contracts missing a critical clause,2.0,Red
+2026-11,K09,Tier 1 contracts missing a critical clause,2.0,Red
+2026-12,K09,Tier 1 contracts missing a critical clause,2.0,Red
+2026-01,K10,Assessed suppliers outside risk appetite,,
+2026-02,K10,Assessed suppliers outside risk appetite,,
+2026-03,K10,Assessed suppliers outside risk appetite,,
+2026-04,K10,Assessed suppliers outside risk appetite,,
+2026-05,K10,Assessed suppliers outside risk appetite,,
+2026-06,K10,Assessed suppliers outside risk appetite,,
+2026-07,K10,Assessed suppliers outside risk appetite,,
+2026-08,K10,Assessed suppliers outside risk appetite,,
+2026-09,K10,Assessed suppliers outside risk appetite,,
+2026-10,K10,Assessed suppliers outside risk appetite,25.0,Red
+2026-11,K10,Assessed suppliers outside risk appetite,30.0,Red
+2026-12,K10,Assessed suppliers outside risk appetite,30.0,Red
