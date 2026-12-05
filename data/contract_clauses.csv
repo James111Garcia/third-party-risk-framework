@@ -1,0 +1,16 @@
+clause_id,clause,purpose,priority
+CL01,Service description and SLAs,"Clear, measurable service levels",High
+CL02,Sub-outsourcing controls,Notice of new sub-contractors and a right to object,High
+CL03,Data location,Known data locations and notice before they change,High
+CL04,Data security requirements,Specific security standards the supplier must meet,Critical
+CL05,Audit and access rights,Inspection rights for Northbridge and its regulators,Critical
+CL06,Incident notification,Notice of incidents within 24 hours,Critical
+CL07,Business continuity,Tested plans aligned to Northbridge's impact tolerances,Critical
+CL08,Termination rights,"Right to exit for breach, regulator instruction or risk change",High
+CL09,Exit assistance,Supplier support and a transition period to move the service,Critical
+CL10,Data return and deletion,"Data returned in a usable format, then securely deleted",High
+CL11,Access on insolvency / escrow,Data (and source code for software) if the supplier fails,High
+CL12,Regulator cooperation,Supplier cooperates with the FCA and PRA,Critical
+CL13,Insurance,Minimum insurance cover held by the supplier,Medium
+CL14,Change of control notice,Notice of ownership change or financial distress,Medium
+CL15,Change management,Notice and staged rollout of changes affecting the service,High

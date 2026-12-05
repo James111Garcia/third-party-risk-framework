@@ -1,0 +1,166 @@
+supplier_id,name,clause_id,clause,priority,status,note,contract_end
+S001,Stratus Cloud,CL01,Service description and SLAs,High,Present,,2028-03-31
+S001,Stratus Cloud,CL02,Sub-outsourcing controls,High,Partial,Sub-contractor list published online; no right to object,2028-03-31
+S001,Stratus Cloud,CL03,Data location,High,Present,,2028-03-31
+S001,Stratus Cloud,CL04,Data security requirements,Critical,Present,,2028-03-31
+S001,Stratus Cloud,CL05,Audit and access rights,Critical,Partial,Standard terms: audit via certifications and pooled audits only,2028-03-31
+S001,Stratus Cloud,CL06,Incident notification,Critical,Present,,2028-03-31
+S001,Stratus Cloud,CL07,Business continuity,Critical,Present,,2028-03-31
+S001,Stratus Cloud,CL08,Termination rights,High,Present,,2028-03-31
+S001,Stratus Cloud,CL09,Exit assistance,Critical,Partial,Standard 30-day transition period,2028-03-31
+S001,Stratus Cloud,CL10,Data return and deletion,High,Present,,2028-03-31
+S001,Stratus Cloud,CL11,Access on insolvency / escrow,High,Present,,2028-03-31
+S001,Stratus Cloud,CL12,Regulator cooperation,Critical,Present,,2028-03-31
+S001,Stratus Cloud,CL13,Insurance,Medium,Present,,2028-03-31
+S001,Stratus Cloud,CL14,Change of control notice,Medium,Present,,2028-03-31
+S001,Stratus Cloud,CL15,Change management,High,Present,,2028-03-31
+S002,Meridian Fund Services,CL01,Service description and SLAs,High,Present,,2027-12-31
+S002,Meridian Fund Services,CL02,Sub-outsourcing controls,High,Present,,2027-12-31
+S002,Meridian Fund Services,CL03,Data location,High,Present,,2027-12-31
+S002,Meridian Fund Services,CL04,Data security requirements,Critical,Present,,2027-12-31
+S002,Meridian Fund Services,CL05,Audit and access rights,Critical,Present,,2027-12-31
+S002,Meridian Fund Services,CL06,Incident notification,Critical,Present,,2027-12-31
+S002,Meridian Fund Services,CL07,Business continuity,Critical,Present,,2027-12-31
+S002,Meridian Fund Services,CL08,Termination rights,High,Present,,2027-12-31
+S002,Meridian Fund Services,CL09,Exit assistance,Critical,Present,,2027-12-31
+S002,Meridian Fund Services,CL10,Data return and deletion,High,Present,,2027-12-31
+S002,Meridian Fund Services,CL11,Access on insolvency / escrow,High,Partial,Data access on insolvency covered; no escrow of pricing models,2027-12-31
+S002,Meridian Fund Services,CL12,Regulator cooperation,Critical,Present,,2027-12-31
+S002,Meridian Fund Services,CL13,Insurance,Medium,Present,,2027-12-31
+S002,Meridian Fund Services,CL14,Change of control notice,Medium,Present,,2027-12-31
+S002,Meridian Fund Services,CL15,Change management,High,Present,,2027-12-31
+S003,Harbourline Custody,CL01,Service description and SLAs,High,Present,,2029-06-30
+S003,Harbourline Custody,CL02,Sub-outsourcing controls,High,Present,,2029-06-30
+S003,Harbourline Custody,CL03,Data location,High,Present,,2029-06-30
+S003,Harbourline Custody,CL04,Data security requirements,Critical,Present,,2029-06-30
+S003,Harbourline Custody,CL05,Audit and access rights,Critical,Present,,2029-06-30
+S003,Harbourline Custody,CL06,Incident notification,Critical,Present,,2029-06-30
+S003,Harbourline Custody,CL07,Business continuity,Critical,Present,,2029-06-30
+S003,Harbourline Custody,CL08,Termination rights,High,Present,,2029-06-30
+S003,Harbourline Custody,CL09,Exit assistance,Critical,Partial,Transition support capped at 60 days,2029-06-30
+S003,Harbourline Custody,CL10,Data return and deletion,High,Present,,2029-06-30
+S003,Harbourline Custody,CL11,Access on insolvency / escrow,High,Present,,2029-06-30
+S003,Harbourline Custody,CL12,Regulator cooperation,Critical,Present,,2029-06-30
+S003,Harbourline Custody,CL13,Insurance,Medium,Present,,2029-06-30
+S003,Harbourline Custody,CL14,Change of control notice,Medium,Present,,2029-06-30
+S003,Harbourline Custody,CL15,Change management,High,Present,,2029-06-30
+S004,Apex Trade Systems,CL01,Service description and SLAs,High,Present,,2028-01-31
+S004,Apex Trade Systems,CL02,Sub-outsourcing controls,High,Present,,2028-01-31
+S004,Apex Trade Systems,CL03,Data location,High,Present,,2028-01-31
+S004,Apex Trade Systems,CL04,Data security requirements,Critical,Present,,2028-01-31
+S004,Apex Trade Systems,CL05,Audit and access rights,Critical,Present,,2028-01-31
+S004,Apex Trade Systems,CL06,Incident notification,Critical,Partial,"Incident notice within 72 hours, not 24",2028-01-31
+S004,Apex Trade Systems,CL07,Business continuity,Critical,Partial,"Supplier must have a plan, but no testing obligation",2028-01-31
+S004,Apex Trade Systems,CL08,Termination rights,High,Present,,2028-01-31
+S004,Apex Trade Systems,CL09,Exit assistance,Critical,Missing,No exit assistance or transition period,2028-01-31
+S004,Apex Trade Systems,CL10,Data return and deletion,High,Present,,2028-01-31
+S004,Apex Trade Systems,CL11,Access on insolvency / escrow,High,Missing,No source code escrow for the trading system,2028-01-31
+S004,Apex Trade Systems,CL12,Regulator cooperation,Critical,Present,,2028-01-31
+S004,Apex Trade Systems,CL13,Insurance,Medium,Present,,2028-01-31
+S004,Apex Trade Systems,CL14,Change of control notice,Medium,Present,,2028-01-31
+S004,Apex Trade Systems,CL15,Change management,High,Present,,2028-01-31
+S006,Ledgerpoint Transfer Agency,CL01,Service description and SLAs,High,Present,,2027-04-30
+S006,Ledgerpoint Transfer Agency,CL02,Sub-outsourcing controls,High,Present,,2027-04-30
+S006,Ledgerpoint Transfer Agency,CL03,Data location,High,Partial,Processing locations in India not listed in the contract,2027-04-30
+S006,Ledgerpoint Transfer Agency,CL04,Data security requirements,Critical,Present,,2027-04-30
+S006,Ledgerpoint Transfer Agency,CL05,Audit and access rights,Critical,Present,,2027-04-30
+S006,Ledgerpoint Transfer Agency,CL06,Incident notification,Critical,Present,,2027-04-30
+S006,Ledgerpoint Transfer Agency,CL07,Business continuity,Critical,Present,,2027-04-30
+S006,Ledgerpoint Transfer Agency,CL08,Termination rights,High,Present,,2027-04-30
+S006,Ledgerpoint Transfer Agency,CL09,Exit assistance,Critical,Partial,"90-day transition, too slow for client dealing tolerance",2027-04-30
+S006,Ledgerpoint Transfer Agency,CL10,Data return and deletion,High,Partial,Data return format not specified,2027-04-30
+S006,Ledgerpoint Transfer Agency,CL11,Access on insolvency / escrow,High,Present,,2027-04-30
+S006,Ledgerpoint Transfer Agency,CL12,Regulator cooperation,Critical,Present,,2027-04-30
+S006,Ledgerpoint Transfer Agency,CL13,Insurance,Medium,Present,,2027-04-30
+S006,Ledgerpoint Transfer Agency,CL14,Change of control notice,Medium,Present,,2027-04-30
+S006,Ledgerpoint Transfer Agency,CL15,Change management,High,Present,,2027-04-30
+S008,Northstar Payments,CL01,Service description and SLAs,High,Present,,2027-08-31
+S008,Northstar Payments,CL02,Sub-outsourcing controls,High,Present,,2027-08-31
+S008,Northstar Payments,CL03,Data location,High,Present,,2027-08-31
+S008,Northstar Payments,CL04,Data security requirements,Critical,Present,,2027-08-31
+S008,Northstar Payments,CL05,Audit and access rights,Critical,Present,,2027-08-31
+S008,Northstar Payments,CL06,Incident notification,Critical,Partial,Incident notice within 48 hours,2027-08-31
+S008,Northstar Payments,CL07,Business continuity,Critical,Present,,2027-08-31
+S008,Northstar Payments,CL08,Termination rights,High,Present,,2027-08-31
+S008,Northstar Payments,CL09,Exit assistance,Critical,Present,,2027-08-31
+S008,Northstar Payments,CL10,Data return and deletion,High,Present,,2027-08-31
+S008,Northstar Payments,CL11,Access on insolvency / escrow,High,Present,,2027-08-31
+S008,Northstar Payments,CL12,Regulator cooperation,Critical,Present,,2027-08-31
+S008,Northstar Payments,CL13,Insurance,Medium,Present,,2027-08-31
+S008,Northstar Payments,CL14,Change of control notice,Medium,Present,,2027-08-31
+S008,Northstar Payments,CL15,Change management,High,Present,,2027-08-31
+S010,Sentinel Cyber,CL01,Service description and SLAs,High,Present,,2027-12-31
+S010,Sentinel Cyber,CL02,Sub-outsourcing controls,High,Present,,2027-12-31
+S010,Sentinel Cyber,CL03,Data location,High,Present,,2027-12-31
+S010,Sentinel Cyber,CL04,Data security requirements,Critical,Present,,2027-12-31
+S010,Sentinel Cyber,CL05,Audit and access rights,Critical,Present,,2027-12-31
+S010,Sentinel Cyber,CL06,Incident notification,Critical,Present,,2027-12-31
+S010,Sentinel Cyber,CL07,Business continuity,Critical,Partial,No commitment to recovery support after a faulty update,2027-12-31
+S010,Sentinel Cyber,CL08,Termination rights,High,Present,,2027-12-31
+S010,Sentinel Cyber,CL09,Exit assistance,Critical,Present,,2027-12-31
+S010,Sentinel Cyber,CL10,Data return and deletion,High,Present,,2027-12-31
+S010,Sentinel Cyber,CL11,Access on insolvency / escrow,High,Present,,2027-12-31
+S010,Sentinel Cyber,CL12,Regulator cooperation,Critical,Present,,2027-12-31
+S010,Sentinel Cyber,CL13,Insurance,Medium,Present,,2027-12-31
+S010,Sentinel Cyber,CL14,Change of control notice,Medium,Present,,2027-12-31
+S010,Sentinel Cyber,CL15,Change management,High,Missing,No notice or staged rollout of agent updates,2027-12-31
+S013,Officeflow 365,CL01,Service description and SLAs,High,Present,,2027-01-31
+S013,Officeflow 365,CL02,Sub-outsourcing controls,High,Partial,No right to object to sub-contractors,2027-01-31
+S013,Officeflow 365,CL03,Data location,High,Present,,2027-01-31
+S013,Officeflow 365,CL04,Data security requirements,Critical,Present,,2027-01-31
+S013,Officeflow 365,CL05,Audit and access rights,Critical,Partial,Standard terms: audit via certifications only,2027-01-31
+S013,Officeflow 365,CL06,Incident notification,Critical,Present,,2027-01-31
+S013,Officeflow 365,CL07,Business continuity,Critical,Present,,2027-01-31
+S013,Officeflow 365,CL08,Termination rights,High,Present,,2027-01-31
+S013,Officeflow 365,CL09,Exit assistance,Critical,Partial,"Standard data export only, no transition support",2027-01-31
+S013,Officeflow 365,CL10,Data return and deletion,High,Present,,2027-01-31
+S013,Officeflow 365,CL11,Access on insolvency / escrow,High,Present,,2027-01-31
+S013,Officeflow 365,CL12,Regulator cooperation,Critical,Present,,2027-01-31
+S013,Officeflow 365,CL13,Insurance,Medium,Present,,2027-01-31
+S013,Officeflow 365,CL14,Change of control notice,Medium,Present,,2027-01-31
+S013,Officeflow 365,CL15,Change management,High,Present,,2027-01-31
+S015,DataVault Backup,CL01,Service description and SLAs,High,Present,,2027-07-31
+S015,DataVault Backup,CL02,Sub-outsourcing controls,High,Present,,2027-07-31
+S015,DataVault Backup,CL03,Data location,High,Present,,2027-07-31
+S015,DataVault Backup,CL04,Data security requirements,Critical,Present,,2027-07-31
+S015,DataVault Backup,CL05,Audit and access rights,Critical,Present,,2027-07-31
+S015,DataVault Backup,CL06,Incident notification,Critical,Partial,Incident notice within 48 hours,2027-07-31
+S015,DataVault Backup,CL07,Business continuity,Critical,Present,,2027-07-31
+S015,DataVault Backup,CL08,Termination rights,High,Present,,2027-07-31
+S015,DataVault Backup,CL09,Exit assistance,Critical,Present,,2027-07-31
+S015,DataVault Backup,CL10,Data return and deletion,High,Present,,2027-07-31
+S015,DataVault Backup,CL11,Access on insolvency / escrow,High,Present,,2027-07-31
+S015,DataVault Backup,CL12,Regulator cooperation,Critical,Present,,2027-07-31
+S015,DataVault Backup,CL13,Insurance,Medium,Present,,2027-07-31
+S015,DataVault Backup,CL14,Change of control notice,Medium,Present,,2027-07-31
+S015,DataVault Backup,CL15,Change management,High,Present,,2027-07-31
+S028,Nimbus Cloud,CL01,Service description and SLAs,High,Present,,2027-12-31
+S028,Nimbus Cloud,CL02,Sub-outsourcing controls,High,Present,,2027-12-31
+S028,Nimbus Cloud,CL03,Data location,High,Present,,2027-12-31
+S028,Nimbus Cloud,CL04,Data security requirements,Critical,Present,,2027-12-31
+S028,Nimbus Cloud,CL05,Audit and access rights,Critical,Partial,Standard terms: audit via certifications only,2027-12-31
+S028,Nimbus Cloud,CL06,Incident notification,Critical,Present,,2027-12-31
+S028,Nimbus Cloud,CL07,Business continuity,Critical,Present,,2027-12-31
+S028,Nimbus Cloud,CL08,Termination rights,High,Present,,2027-12-31
+S028,Nimbus Cloud,CL09,Exit assistance,Critical,Partial,Standard 30-day transition period,2027-12-31
+S028,Nimbus Cloud,CL10,Data return and deletion,High,Present,,2027-12-31
+S028,Nimbus Cloud,CL11,Access on insolvency / escrow,High,Present,,2027-12-31
+S028,Nimbus Cloud,CL12,Regulator cooperation,Critical,Present,,2027-12-31
+S028,Nimbus Cloud,CL13,Insurance,Medium,Present,,2027-12-31
+S028,Nimbus Cloud,CL14,Change of control notice,Medium,Present,,2027-12-31
+S028,Nimbus Cloud,CL15,Change management,High,Present,,2027-12-31
+S030,IndexPoint,CL01,Service description and SLAs,High,Present,,2027-02-15
+S030,IndexPoint,CL02,Sub-outsourcing controls,High,Present,,2027-02-15
+S030,IndexPoint,CL03,Data location,High,Present,,2027-02-15
+S030,IndexPoint,CL04,Data security requirements,Critical,Present,,2027-02-15
+S030,IndexPoint,CL05,Audit and access rights,Critical,Partial,Audit rights limited to licence compliance,2027-02-15
+S030,IndexPoint,CL06,Incident notification,Critical,Present,,2027-02-15
+S030,IndexPoint,CL07,Business continuity,Critical,Present,,2027-02-15
+S030,IndexPoint,CL08,Termination rights,High,Present,,2027-02-15
+S030,IndexPoint,CL09,Exit assistance,Critical,Missing,Licence ends with no transition period,2027-02-15
+S030,IndexPoint,CL10,Data return and deletion,High,Partial,"Licensed data must be deleted, no return",2027-02-15
+S030,IndexPoint,CL11,Access on insolvency / escrow,High,Present,,2027-02-15
+S030,IndexPoint,CL12,Regulator cooperation,Critical,Present,,2027-02-15
+S030,IndexPoint,CL13,Insurance,Medium,Present,,2027-02-15
+S030,IndexPoint,CL14,Change of control notice,Medium,Present,,2027-02-15
+S030,IndexPoint,CL15,Change management,High,Present,,2027-02-15
