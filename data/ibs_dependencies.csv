@@ -1,0 +1,7 @@
+ibs_id,name,direct_suppliers,indirect_dependencies,direct,indirect
+IBS01,Portfolio management and trading,8,2,Apex Trade Systems; Harbourline Custody; Kestrel Risk Analytics; Officeflow 365; Quantis ESG Data; Sentinel Cyber; Stratus Cloud; Ticker Data,Global Settlement Network; Nimbus Cloud
+IBS02,Fund pricing,7,0,DataVault Backup; IndexPoint; Meridian Fund Services; Nimbus Cloud; Sentinel Cyber; Stratus Cloud; Ticker Data,
+IBS03,Client dealing (subscriptions and redemptions),9,2,DataVault Backup; DocuSafe Archive; Harbourline Custody; Ledgerpoint Transfer Agency; Meridian Fund Services; Northstar Payments; Sentinel Cyber; Stratus Cloud; Telnet Comms,Global Settlement Network; Nimbus Cloud
+IBS04,Client online account access,6,1,Brightline CRM; Clientview Portal; DataVault Backup; Sentinel Cyber; Stratus Cloud; Telnet Comms,Nimbus Cloud
+IBS05,Client reporting,6,0,IndexPoint; Ledgerpoint Transfer Agency; Meridian Fund Services; PrintPost Documents; Sentinel Cyber; Stratus Cloud,
+IBS06,Regulatory reporting,3,1,Officeflow 365; RegReport Pro; Sentinel Cyber,Nimbus Cloud

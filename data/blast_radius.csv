@@ -1,0 +1,42 @@
+name,kind,tier,services_direct,services_total,services_via_others,suppliers_relying_on_it,hard_to_replace,services
+Sentinel Cyber,supplier,1,6,6,0,0,False,IBS01; IBS02; IBS03; IBS04; IBS05; IBS06
+Stratus Cloud,supplier,1,5,5,0,5,True,IBS01; IBS02; IBS03; IBS04; IBS05
+Nimbus Cloud,supplier,1,1,5,4,5,True,IBS01; IBS02; IBS03; IBS04; IBS06
+Meridian Fund Services,supplier,1,3,3,0,0,True,IBS02; IBS03; IBS05
+DataVault Backup,supplier,1,3,3,0,0,False,IBS02; IBS03; IBS04
+Global Settlement Network,fourth_party,,0,2,2,1,False,IBS01; IBS03
+Harbourline Custody,supplier,1,2,2,0,0,True,IBS01; IBS03
+Ticker Data,supplier,2,2,2,0,0,False,IBS01; IBS02
+Ledgerpoint Transfer Agency,supplier,1,2,2,0,0,True,IBS03; IBS05
+Officeflow 365,supplier,1,2,2,0,0,True,IBS01; IBS06
+IndexPoint,supplier,1,2,2,0,0,True,IBS02; IBS05
+Telnet Comms,supplier,2,2,2,0,0,False,IBS03; IBS04
+Apex Trade Systems,supplier,1,1,1,0,0,True,IBS01
+Clientview Portal,supplier,2,1,1,0,0,False,IBS04
+Northstar Payments,supplier,1,1,1,0,0,True,IBS03
+RegReport Pro,supplier,2,1,1,0,0,False,IBS06
+PrintPost Documents,supplier,2,1,1,0,0,False,IBS05
+Brightline CRM,supplier,2,1,1,0,0,False,IBS04
+Kestrel Risk Analytics,supplier,2,1,1,0,0,False,IBS01
+Quantis ESG Data,supplier,3,1,1,0,0,False,IBS01
+DocuSafe Archive,supplier,2,1,1,0,0,False,IBS03
+PayFlex HR,supplier,2,0,0,0,0,False,
+Grantley & Co,supplier,3,0,0,0,0,False,
+Fairway Legal,supplier,3,0,0,0,0,False,
+Summit Consulting,supplier,3,0,0,0,0,False,
+Ironclad Security Testing,supplier,3,0,0,0,0,False,
+Vantage Recruitment,supplier,3,0,0,0,0,False,
+Clearview Cleaning,supplier,3,0,0,0,0,False,
+Greenleaf Catering,supplier,3,0,0,0,0,False,
+SecureDoor Facilities,supplier,3,0,0,0,0,False,
+Pinnacle Print,supplier,3,0,0,0,0,False,
+Courier Express,supplier,3,0,0,0,0,False,
+Helix IT Support,supplier,3,0,0,0,0,False,
+LearnHub,supplier,3,0,0,0,0,False,
+TravelWise,supplier,3,0,0,0,0,False,
+Brightwater Insurance Brokers,supplier,3,0,0,0,0,False,
+Coastline Translation,supplier,3,0,0,0,0,False,
+Metro Office Supplies,supplier,3,0,0,0,0,False,
+Insight Survey Co,supplier,3,0,0,0,0,False,
+Quorum Board Portal,supplier,3,0,0,0,0,False,
+Atlas Shredding,supplier,3,0,0,0,0,False,
