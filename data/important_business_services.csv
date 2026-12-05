@@ -1,0 +1,7 @@
+ibs_id,name,description,client_harm_if_disrupted,impact_tolerance
+IBS01,Portfolio management and trading,Make investment decisions and execute trades for client funds,Funds can't react to markets; clients exposed to losses they can't avoid,Ability to trade restored within 1 business day
+IBS02,Fund pricing,Calculate and publish daily net asset value (NAV) prices for every fund,Clients can't buy or sell at a fair price,Prices published no later than end of the next business day
+IBS03,Client dealing (subscriptions and redemptions),Process client instructions to invest in and withdraw from funds,Clients can't access their money or invest when they choose,Deals settled no more than 2 business days late
+IBS04,Client online account access,Clients view holdings and place instructions through the online portal,Clients can't see or manage their investments,Portal unavailable for no more than 24 hours
+IBS05,Client reporting,"Issue periodic statements, valuations and tax documents","Clients lack information they need, including for tax returns",Statements issued no more than 5 business days late
+IBS06,Regulatory reporting,Submit required reports to the FCA and other authorities,Breach of regulatory obligations; reduced market transparency,Reports submitted no more than 2 business days late
