@@ -1,0 +1,121 @@
+supplier_id,name,tier,domain,inherent_risk,control_effectiveness,control_score,residual_risk,residual_rating,outside_appetite,failed_key_controls,findings
+S001,Stratus Cloud,1,Cyber security,5,Strong,1.0,3,Medium,False,,
+S001,Stratus Cloud,1,Data protection,4,Strong,1.0,2,Low,False,,
+S001,Stratus Cloud,1,Resilience,5,Strong,1.0,3,Medium,False,,
+S001,Stratus Cloud,1,Financial health,4,Strong,1.0,2,Low,False,,
+S001,Stratus Cloud,1,Regulatory and legal,3,Strong,1.0,1,Low,False,,
+S001,Stratus Cloud,1,Concentration and sub-outsourcing,4,Strong,1.0,2,Low,False,,
+S002,Meridian Fund Services,1,Cyber security,4,Strong,0.9,2,Low,False,,C3: Partial
+S002,Meridian Fund Services,1,Data protection,4,Strong,1.0,2,Low,False,,
+S002,Meridian Fund Services,1,Resilience,5,Strong,1.0,3,Medium,False,,
+S002,Meridian Fund Services,1,Financial health,4,Strong,1.0,2,Low,False,,
+S002,Meridian Fund Services,1,Regulatory and legal,3,Strong,1.0,1,Low,False,,
+S002,Meridian Fund Services,1,Concentration and sub-outsourcing,4,Strong,1.0,2,Low,False,,
+S003,Harbourline Custody,1,Cyber security,3,Strong,1.0,1,Low,False,,
+S003,Harbourline Custody,1,Data protection,2,Strong,1.0,1,Low,False,,
+S003,Harbourline Custody,1,Resilience,5,Strong,1.0,3,Medium,False,,
+S003,Harbourline Custody,1,Financial health,3,Strong,1.0,1,Low,False,,
+S003,Harbourline Custody,1,Regulatory and legal,2,Strong,1.0,1,Low,False,,
+S003,Harbourline Custody,1,Concentration and sub-outsourcing,2,Strong,1.0,1,Low,False,,
+S004,Apex Trade Systems,1,Cyber security,3,Strong,0.9,1,Low,False,,C3: Partial
+S004,Apex Trade Systems,1,Data protection,2,Strong,1.0,1,Low,False,,
+S004,Apex Trade Systems,1,Resilience,4,Weak,0.6,4,High,True,R2: Recovery plan not tested,R2: No (no evidence) | R3: Partial | R5: Partial
+S004,Apex Trade Systems,1,Financial health,4,Strong,0.88,2,Low,False,,F1: Yes (no evidence)
+S004,Apex Trade Systems,1,Regulatory and legal,3,Strong,1.0,1,Low,False,,
+S004,Apex Trade Systems,1,Concentration and sub-outsourcing,4,Weak,0.62,4,High,True,K4: No exit assistance or data return,K3: Partial | K4: No (no evidence)
+S005,Ticker Data,2,Cyber security,2,Strong,1.0,1,Low,False,,
+S005,Ticker Data,2,Data protection,1,Strong,1.0,1,Low,False,,
+S005,Ticker Data,2,Resilience,4,Strong,1.0,2,Low,False,,
+S005,Ticker Data,2,Financial health,2,Strong,1.0,1,Low,False,,
+S005,Ticker Data,2,Regulatory and legal,2,Strong,1.0,1,Low,False,,
+S005,Ticker Data,2,Concentration and sub-outsourcing,3,Strong,1.0,1,Low,False,,
+S006,Ledgerpoint Transfer Agency,1,Cyber security,4,Strong,1.0,2,Low,False,,
+S006,Ledgerpoint Transfer Agency,1,Data protection,5,Adequate,0.8,4,High,True,,D2: Partial (no evidence) | D3: Partial (no evidence)
+S006,Ledgerpoint Transfer Agency,1,Resilience,5,Strong,0.9,3,Medium,False,,R5: Partial
+S006,Ledgerpoint Transfer Agency,1,Financial health,4,Strong,1.0,2,Low,False,,
+S006,Ledgerpoint Transfer Agency,1,Regulatory and legal,4,Strong,0.9,2,Low,False,,G3: Partial
+S006,Ledgerpoint Transfer Agency,1,Concentration and sub-outsourcing,4,Strong,0.88,2,Low,False,,K3: Partial
+S007,Clientview Portal,2,Cyber security,4,Strong,1.0,2,Low,False,,
+S007,Clientview Portal,2,Data protection,4,Strong,1.0,2,Low,False,,
+S007,Clientview Portal,2,Resilience,3,Strong,1.0,1,Low,False,,
+S007,Clientview Portal,2,Financial health,3,Strong,1.0,1,Low,False,,
+S007,Clientview Portal,2,Regulatory and legal,3,Strong,1.0,1,Low,False,,
+S007,Clientview Portal,2,Concentration and sub-outsourcing,3,Strong,1.0,1,Low,False,,
+S008,Northstar Payments,1,Cyber security,4,Strong,1.0,2,Low,False,,
+S008,Northstar Payments,1,Data protection,4,Strong,1.0,2,Low,False,,
+S008,Northstar Payments,1,Resilience,4,Strong,0.9,2,Low,False,,R5: Partial
+S008,Northstar Payments,1,Financial health,3,Strong,1.0,1,Low,False,,
+S008,Northstar Payments,1,Regulatory and legal,2,Strong,1.0,1,Low,False,,
+S008,Northstar Payments,1,Concentration and sub-outsourcing,2,Strong,0.88,1,Low,False,,K3: Partial
+S009,RegReport Pro,2,Cyber security,3,Strong,1.0,1,Low,False,,
+S009,RegReport Pro,2,Data protection,2,Strong,1.0,1,Low,False,,
+S009,RegReport Pro,2,Resilience,3,Strong,1.0,1,Low,False,,
+S009,RegReport Pro,2,Financial health,3,Strong,1.0,1,Low,False,,
+S009,RegReport Pro,2,Regulatory and legal,4,Weak,0.67,4,High,True,G4: No current signed contract,G4: No (no evidence)
+S009,RegReport Pro,2,Concentration and sub-outsourcing,3,Strong,1.0,1,Low,False,,
+S010,Sentinel Cyber,1,Cyber security,5,Weak,0.8,5,High,True,C5: Updates released to all clients at once,C5: No
+S010,Sentinel Cyber,1,Data protection,2,Strong,1.0,1,Low,False,,
+S010,Sentinel Cyber,1,Resilience,4,Adequate,0.8,3,Medium,False,,R4: Partial | R5: Partial
+S010,Sentinel Cyber,1,Financial health,2,Strong,1.0,1,Low,False,,
+S010,Sentinel Cyber,1,Regulatory and legal,4,Strong,1.0,2,Low,False,,
+S010,Sentinel Cyber,1,Concentration and sub-outsourcing,1,Strong,0.88,1,Low,False,,K3: Partial
+S011,PrintPost Documents,2,Cyber security,4,Weak,0.5,4,High,True,C1: No independent security certification,C1: No (no evidence) | C2: Partial
+S011,PrintPost Documents,2,Data protection,4,Strong,1.0,2,Low,False,,
+S011,PrintPost Documents,2,Resilience,3,Weak,0.5,3,Medium,False,R2: Recovery plan not tested,R2: No (no evidence)
+S011,PrintPost Documents,2,Financial health,2,Strong,1.0,1,Low,False,,
+S011,PrintPost Documents,2,Regulatory and legal,3,Strong,1.0,1,Low,False,,
+S011,PrintPost Documents,2,Concentration and sub-outsourcing,1,Adequate,0.75,1,Low,False,,K1: Partial (no evidence)
+S012,Brightline CRM,2,Cyber security,4,Strong,1.0,2,Low,False,,
+S012,Brightline CRM,2,Data protection,4,Strong,1.0,2,Low,False,,
+S012,Brightline CRM,2,Resilience,3,Strong,1.0,1,Low,False,,
+S012,Brightline CRM,2,Financial health,2,Strong,1.0,1,Low,False,,
+S012,Brightline CRM,2,Regulatory and legal,2,Strong,1.0,1,Low,False,,
+S012,Brightline CRM,2,Concentration and sub-outsourcing,3,Strong,1.0,1,Low,False,,
+S013,Officeflow 365,1,Cyber security,3,Strong,1.0,1,Low,False,,
+S013,Officeflow 365,1,Data protection,2,Strong,1.0,1,Low,False,,
+S013,Officeflow 365,1,Resilience,5,Strong,1.0,3,Medium,False,,
+S013,Officeflow 365,1,Financial health,3,Strong,1.0,1,Low,False,,
+S013,Officeflow 365,1,Regulatory and legal,3,Strong,0.9,1,Low,False,,G3: Partial
+S013,Officeflow 365,1,Concentration and sub-outsourcing,2,Strong,0.88,1,Low,False,,K2: Partial
+S014,PayFlex HR,2,Cyber security,3,Adequate,0.83,2,Low,False,,C2: Partial
+S014,PayFlex HR,2,Data protection,2,Strong,1.0,1,Low,False,,
+S014,PayFlex HR,2,Resilience,1,Strong,1.0,1,Low,False,,
+S014,PayFlex HR,2,Financial health,3,Strong,1.0,1,Low,False,,
+S014,PayFlex HR,2,Regulatory and legal,3,Strong,1.0,1,Low,False,,
+S014,PayFlex HR,2,Concentration and sub-outsourcing,1,Strong,1.0,1,Low,False,,
+S015,DataVault Backup,1,Cyber security,4,Strong,1.0,2,Low,False,,
+S015,DataVault Backup,1,Data protection,4,Strong,1.0,2,Low,False,,
+S015,DataVault Backup,1,Resilience,4,Strong,0.9,2,Low,False,,R5: Partial
+S015,DataVault Backup,1,Financial health,3,Strong,1.0,1,Low,False,,
+S015,DataVault Backup,1,Regulatory and legal,3,Strong,1.0,1,Low,False,,
+S015,DataVault Backup,1,Concentration and sub-outsourcing,3,Strong,0.88,1,Low,False,,K3: Partial
+S016,Kestrel Risk Analytics,2,Cyber security,3,Strong,1.0,1,Low,False,,
+S016,Kestrel Risk Analytics,2,Data protection,3,Strong,1.0,1,Low,False,,
+S016,Kestrel Risk Analytics,2,Resilience,3,Strong,1.0,1,Low,False,,
+S016,Kestrel Risk Analytics,2,Financial health,2,Strong,1.0,1,Low,False,,
+S016,Kestrel Risk Analytics,2,Regulatory and legal,3,Strong,1.0,1,Low,False,,
+S016,Kestrel Risk Analytics,2,Concentration and sub-outsourcing,3,Strong,1.0,1,Low,False,,
+S028,Nimbus Cloud,1,Cyber security,3,Strong,1.0,1,Low,False,,
+S028,Nimbus Cloud,1,Data protection,2,Strong,1.0,1,Low,False,,
+S028,Nimbus Cloud,1,Resilience,4,Strong,1.0,2,Low,False,,
+S028,Nimbus Cloud,1,Financial health,4,Strong,1.0,2,Low,False,,
+S028,Nimbus Cloud,1,Regulatory and legal,3,Strong,0.9,1,Low,False,,G3: Partial
+S028,Nimbus Cloud,1,Concentration and sub-outsourcing,4,Strong,1.0,2,Low,False,,
+S030,IndexPoint,1,Cyber security,2,Strong,1.0,1,Low,False,,
+S030,IndexPoint,1,Data protection,2,Strong,1.0,1,Low,False,,
+S030,IndexPoint,1,Resilience,5,Strong,0.9,3,Medium,False,,R5: Partial
+S030,IndexPoint,1,Financial health,3,Strong,1.0,1,Low,False,,
+S030,IndexPoint,1,Regulatory and legal,3,Strong,1.0,1,Low,False,,
+S030,IndexPoint,1,Concentration and sub-outsourcing,2,Weak,0.62,2,Low,False,K4: No exit assistance or data return,K3: Partial | K4: No (no evidence)
+S031,Telnet Comms,2,Cyber security,2,Strong,1.0,1,Low,False,,
+S031,Telnet Comms,2,Data protection,1,Strong,1.0,1,Low,False,,
+S031,Telnet Comms,2,Resilience,4,Strong,1.0,2,Low,False,,
+S031,Telnet Comms,2,Financial health,2,Strong,1.0,1,Low,False,,
+S031,Telnet Comms,2,Regulatory and legal,2,Strong,1.0,1,Low,False,,
+S031,Telnet Comms,2,Concentration and sub-outsourcing,1,Strong,1.0,1,Low,False,,
+S032,DocuSafe Archive,2,Cyber security,4,Adequate,0.67,3,Medium,False,,C1: Partial | C2: Partial
+S032,DocuSafe Archive,2,Data protection,5,Weak,0.67,5,High,True,D3: No safeguards for data leaving the UK,D3: No (no evidence)
+S032,DocuSafe Archive,2,Resilience,3,Adequate,0.75,2,Low,False,,R2: Partial (no evidence)
+S032,DocuSafe Archive,2,Financial health,2,Strong,1.0,1,Low,False,,
+S032,DocuSafe Archive,2,Regulatory and legal,3,Strong,1.0,1,Low,False,,
+S032,DocuSafe Archive,2,Concentration and sub-outsourcing,3,Adequate,0.75,2,Low,False,,K1: Partial (no evidence)

@@ -1,0 +1,29 @@
+question_id,domain,question,evidence_required,core
+C1,Cyber security,Do you hold a current ISO 27001 certificate or SOC 2 Type II report covering this service?,Yes,Yes
+C2,Cyber security,Is multi-factor authentication enforced for all privileged and remote access?,No,Yes
+C3,Cyber security,"Is an independent penetration test run at least annually, with all high-severity findings fixed?",Yes,No
+C4,Cyber security,Will you notify Northbridge of security incidents affecting our service within 24 hours?,No,Yes
+C5,Cyber security,"Are software updates tested and released in stages, rather than to all clients at once?",No,No
+D1,Data protection,Is Northbridge data encrypted at rest and in transit?,No,Yes
+D2,Data protection,Are all locations where our data is stored or processed documented and agreed with us?,Yes,Yes
+D3,Data protection,"Where data leaves the UK, are approved transfer safeguards in place (e.g. an IDTA)?",Yes,No
+D4,Data protection,Is access to client data restricted to named roles and logged?,No,No
+D5,Data protection,Will you securely delete our data at the end of the contract and confirm in writing?,No,No
+R1,Resilience,Do you have a documented business continuity and disaster recovery plan for this service?,Yes,Yes
+R2,Resilience,Has that plan been tested in the last 12 months?,Yes,Yes
+R3,Resilience,Can you restore the service within Northbridge's impact tolerance for the services it supports?,No,No
+R4,Resilience,Will you take part in joint resilience testing with Northbridge?,No,No
+R5,Resilience,Is the service run from more than one site or cloud region?,No,No
+F1,Financial health,Have you provided audited accounts for the last two years?,Yes,Yes
+F2,Financial health,Have you been profitable or cash-flow positive in each of the last two years?,No,No
+F3,Financial health,Do you hold adequate professional indemnity and cyber insurance?,Yes,No
+F4,Financial health,Are you free of litigation that could threaten your business?,No,No
+G1,Regulatory and legal,Do you hold all authorisations required to provide this service?,No,Yes
+G2,Regulatory and legal,Have you been free of regulatory sanctions in the last three years?,No,No
+G3,Regulatory and legal,Does the contract give Northbridge and its regulators full access and audit rights?,Yes,Yes
+G4,Regulatory and legal,"Is there a current, signed contract covering this service?",Yes,Yes
+G5,Regulatory and legal,Do you publish a modern slavery statement and an environmental policy?,No,No
+K1,Concentration and sub-outsourcing,Have you provided a list of the key sub-contractors used for our service?,Yes,Yes
+K2,Concentration and sub-outsourcing,"Will you notify us before changing key sub-contractors, giving us the right to object?",No,No
+K3,Concentration and sub-outsourcing,Are your key sub-contractors held to controls equivalent to yours?,No,No
+K4,Concentration and sub-outsourcing,Does the contract include exit assistance and data return if the service ends?,Yes,Yes

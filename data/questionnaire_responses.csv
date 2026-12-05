@@ -1,0 +1,428 @@
+supplier_id,question_id,answer,evidence_provided
+S001,C1,Yes,Yes
+S001,C2,Yes,Not required
+S001,C3,Yes,Yes
+S001,C4,Yes,Not required
+S001,C5,Yes,Not required
+S001,D1,Yes,Not required
+S001,D2,Yes,Yes
+S001,D3,Yes,Yes
+S001,D4,Yes,Not required
+S001,D5,Yes,Not required
+S001,R1,Yes,Yes
+S001,R2,Yes,Yes
+S001,R3,Yes,Not required
+S001,R4,Yes,Not required
+S001,R5,Yes,Not required
+S001,F1,Yes,Yes
+S001,F2,Yes,Not required
+S001,F3,Yes,Yes
+S001,F4,Yes,Not required
+S001,G1,Yes,Not required
+S001,G2,Yes,Not required
+S001,G3,Yes,Yes
+S001,G4,Yes,Yes
+S001,G5,Yes,Not required
+S001,K1,Yes,Yes
+S001,K2,Yes,Not required
+S001,K3,Yes,Not required
+S001,K4,Yes,Yes
+S002,C1,Yes,Yes
+S002,C2,Yes,Not required
+S002,C3,Partial,Yes
+S002,C4,Yes,Not required
+S002,C5,Yes,Not required
+S002,D1,Yes,Not required
+S002,D2,Yes,Yes
+S002,D3,Yes,Yes
+S002,D4,Yes,Not required
+S002,D5,Yes,Not required
+S002,R1,Yes,Yes
+S002,R2,Yes,Yes
+S002,R3,Yes,Not required
+S002,R4,Yes,Not required
+S002,R5,Yes,Not required
+S002,F1,Yes,Yes
+S002,F2,Yes,Not required
+S002,F3,Yes,Yes
+S002,F4,Yes,Not required
+S002,G1,Yes,Not required
+S002,G2,Yes,Not required
+S002,G3,Yes,Yes
+S002,G4,Yes,Yes
+S002,G5,Yes,Not required
+S002,K1,Yes,Yes
+S002,K2,Yes,Not required
+S002,K3,Yes,Not required
+S002,K4,Yes,Yes
+S003,C1,Yes,Yes
+S003,C2,Yes,Not required
+S003,C3,Yes,Yes
+S003,C4,Yes,Not required
+S003,C5,Yes,Not required
+S003,D1,Yes,Not required
+S003,D2,Yes,Yes
+S003,D3,Yes,Yes
+S003,D4,Yes,Not required
+S003,D5,Yes,Not required
+S003,R1,Yes,Yes
+S003,R2,Yes,Yes
+S003,R3,Yes,Not required
+S003,R4,Yes,Not required
+S003,R5,Yes,Not required
+S003,F1,Yes,Yes
+S003,F2,Yes,Not required
+S003,F3,Yes,Yes
+S003,F4,Yes,Not required
+S003,G1,Yes,Not required
+S003,G2,Yes,Not required
+S003,G3,Yes,Yes
+S003,G4,Yes,Yes
+S003,G5,Yes,Not required
+S003,K1,Yes,Yes
+S003,K2,Yes,Not required
+S003,K3,Yes,Not required
+S003,K4,Yes,Yes
+S004,C1,Yes,Yes
+S004,C2,Yes,Not required
+S004,C3,Partial,Yes
+S004,C4,Yes,Not required
+S004,C5,Yes,Not required
+S004,D1,Yes,Not required
+S004,D2,Yes,Yes
+S004,D3,Yes,Yes
+S004,D4,Yes,Not required
+S004,D5,Yes,Not required
+S004,R1,Yes,Yes
+S004,R2,No,No
+S004,R3,Partial,Not required
+S004,R4,Yes,Not required
+S004,R5,Partial,Not required
+S004,F1,Yes,No
+S004,F2,Yes,Not required
+S004,F3,Yes,Yes
+S004,F4,Yes,Not required
+S004,G1,Yes,Not required
+S004,G2,Yes,Not required
+S004,G3,Yes,Yes
+S004,G4,Yes,Yes
+S004,G5,Yes,Not required
+S004,K1,Yes,Yes
+S004,K2,Yes,Not required
+S004,K3,Partial,Not required
+S004,K4,No,No
+S005,C1,Yes,Yes
+S005,C2,Yes,Not required
+S005,C4,Yes,Not required
+S005,D1,Yes,Not required
+S005,D2,Yes,Yes
+S005,R1,Yes,Yes
+S005,R2,Yes,Yes
+S005,F1,Yes,Yes
+S005,G1,Yes,Not required
+S005,G3,Yes,Yes
+S005,G4,Yes,Yes
+S005,K1,Yes,Yes
+S005,K4,Yes,Yes
+S006,C1,Yes,Yes
+S006,C2,Yes,Not required
+S006,C3,Yes,Yes
+S006,C4,Yes,Not required
+S006,C5,Yes,Not required
+S006,D1,Yes,Not required
+S006,D2,Partial,No
+S006,D3,Partial,No
+S006,D4,Yes,Not required
+S006,D5,Yes,Not required
+S006,R1,Yes,Yes
+S006,R2,Yes,Yes
+S006,R3,Yes,Not required
+S006,R4,Yes,Not required
+S006,R5,Partial,Not required
+S006,F1,Yes,Yes
+S006,F2,Yes,Not required
+S006,F3,Yes,Yes
+S006,F4,Yes,Not required
+S006,G1,Yes,Not required
+S006,G2,Yes,Not required
+S006,G3,Partial,Yes
+S006,G4,Yes,Yes
+S006,G5,Yes,Not required
+S006,K1,Yes,Yes
+S006,K2,Yes,Not required
+S006,K3,Partial,Not required
+S006,K4,Yes,Yes
+S007,C1,Yes,Yes
+S007,C2,Yes,Not required
+S007,C4,Yes,Not required
+S007,D1,Yes,Not required
+S007,D2,Yes,Yes
+S007,R1,Yes,Yes
+S007,R2,Yes,Yes
+S007,F1,Yes,Yes
+S007,G1,Yes,Not required
+S007,G3,Yes,Yes
+S007,G4,Yes,Yes
+S007,K1,Yes,Yes
+S007,K4,Yes,Yes
+S008,C1,Yes,Yes
+S008,C2,Yes,Not required
+S008,C3,Yes,Yes
+S008,C4,Yes,Not required
+S008,C5,Yes,Not required
+S008,D1,Yes,Not required
+S008,D2,Yes,Yes
+S008,D3,Yes,Yes
+S008,D4,Yes,Not required
+S008,D5,Yes,Not required
+S008,R1,Yes,Yes
+S008,R2,Yes,Yes
+S008,R3,Yes,Not required
+S008,R4,Yes,Not required
+S008,R5,Partial,Not required
+S008,F1,Yes,Yes
+S008,F2,Yes,Not required
+S008,F3,Yes,Yes
+S008,F4,Yes,Not required
+S008,G1,Yes,Not required
+S008,G2,Yes,Not required
+S008,G3,Yes,Yes
+S008,G4,Yes,Yes
+S008,G5,Yes,Not required
+S008,K1,Yes,Yes
+S008,K2,Yes,Not required
+S008,K3,Partial,Not required
+S008,K4,Yes,Yes
+S009,C1,Yes,Yes
+S009,C2,Yes,Not required
+S009,C4,Yes,Not required
+S009,D1,Yes,Not required
+S009,D2,Yes,Yes
+S009,R1,Yes,Yes
+S009,R2,Yes,Yes
+S009,F1,Yes,Yes
+S009,G1,Yes,Not required
+S009,G3,Yes,Yes
+S009,G4,No,No
+S009,K1,Yes,Yes
+S009,K4,Yes,Yes
+S010,C1,Yes,Yes
+S010,C2,Yes,Not required
+S010,C3,Yes,Yes
+S010,C4,Yes,Not required
+S010,C5,No,Not required
+S010,D1,Yes,Not required
+S010,D2,Yes,Yes
+S010,D3,Yes,Yes
+S010,D4,Yes,Not required
+S010,D5,Yes,Not required
+S010,R1,Yes,Yes
+S010,R2,Yes,Yes
+S010,R3,Yes,Not required
+S010,R4,Partial,Not required
+S010,R5,Partial,Not required
+S010,F1,Yes,Yes
+S010,F2,Yes,Not required
+S010,F3,Yes,Yes
+S010,F4,Yes,Not required
+S010,G1,Yes,Not required
+S010,G2,Yes,Not required
+S010,G3,Yes,Yes
+S010,G4,Yes,Yes
+S010,G5,Yes,Not required
+S010,K1,Yes,Yes
+S010,K2,Yes,Not required
+S010,K3,Partial,Not required
+S010,K4,Yes,Yes
+S011,C1,No,No
+S011,C2,Partial,Not required
+S011,C4,Yes,Not required
+S011,D1,Yes,Not required
+S011,D2,Yes,Yes
+S011,R1,Yes,Yes
+S011,R2,No,No
+S011,F1,Yes,Yes
+S011,G1,Yes,Not required
+S011,G3,Yes,Yes
+S011,G4,Yes,Yes
+S011,K1,Partial,No
+S011,K4,Yes,Yes
+S012,C1,Yes,Yes
+S012,C2,Yes,Not required
+S012,C4,Yes,Not required
+S012,D1,Yes,Not required
+S012,D2,Yes,Yes
+S012,R1,Yes,Yes
+S012,R2,Yes,Yes
+S012,F1,Yes,Yes
+S012,G1,Yes,Not required
+S012,G3,Yes,Yes
+S012,G4,Yes,Yes
+S012,K1,Yes,Yes
+S012,K4,Yes,Yes
+S013,C1,Yes,Yes
+S013,C2,Yes,Not required
+S013,C3,Yes,Yes
+S013,C4,Yes,Not required
+S013,C5,Yes,Not required
+S013,D1,Yes,Not required
+S013,D2,Yes,Yes
+S013,D3,Yes,Yes
+S013,D4,Yes,Not required
+S013,D5,Yes,Not required
+S013,R1,Yes,Yes
+S013,R2,Yes,Yes
+S013,R3,Yes,Not required
+S013,R4,Yes,Not required
+S013,R5,Yes,Not required
+S013,F1,Yes,Yes
+S013,F2,Yes,Not required
+S013,F3,Yes,Yes
+S013,F4,Yes,Not required
+S013,G1,Yes,Not required
+S013,G2,Yes,Not required
+S013,G3,Partial,Yes
+S013,G4,Yes,Yes
+S013,G5,Yes,Not required
+S013,K1,Yes,Yes
+S013,K2,Partial,Not required
+S013,K3,Yes,Not required
+S013,K4,Yes,Yes
+S014,C1,Yes,Yes
+S014,C2,Partial,Not required
+S014,C4,Yes,Not required
+S014,D1,Yes,Not required
+S014,D2,Yes,Yes
+S014,R1,Yes,Yes
+S014,R2,Yes,Yes
+S014,F1,Yes,Yes
+S014,G1,Yes,Not required
+S014,G3,Yes,Yes
+S014,G4,Yes,Yes
+S014,K1,Yes,Yes
+S014,K4,Yes,Yes
+S015,C1,Yes,Yes
+S015,C2,Yes,Not required
+S015,C3,Yes,Yes
+S015,C4,Yes,Not required
+S015,C5,Yes,Not required
+S015,D1,Yes,Not required
+S015,D2,Yes,Yes
+S015,D3,Yes,Yes
+S015,D4,Yes,Not required
+S015,D5,Yes,Not required
+S015,R1,Yes,Yes
+S015,R2,Yes,Yes
+S015,R3,Yes,Not required
+S015,R4,Yes,Not required
+S015,R5,Partial,Not required
+S015,F1,Yes,Yes
+S015,F2,Yes,Not required
+S015,F3,Yes,Yes
+S015,F4,Yes,Not required
+S015,G1,Yes,Not required
+S015,G2,Yes,Not required
+S015,G3,Yes,Yes
+S015,G4,Yes,Yes
+S015,G5,Yes,Not required
+S015,K1,Yes,Yes
+S015,K2,Yes,Not required
+S015,K3,Partial,Not required
+S015,K4,Yes,Yes
+S016,C1,Yes,Yes
+S016,C2,Yes,Not required
+S016,C4,Yes,Not required
+S016,D1,Yes,Not required
+S016,D2,Yes,Yes
+S016,D3,Yes,Yes
+S016,R1,Yes,Yes
+S016,R2,Yes,Yes
+S016,F1,Yes,Yes
+S016,G1,Yes,Not required
+S016,G3,Yes,Yes
+S016,G4,Yes,Yes
+S016,K1,Yes,Yes
+S016,K4,Yes,Yes
+S028,C1,Yes,Yes
+S028,C2,Yes,Not required
+S028,C3,Yes,Yes
+S028,C4,Yes,Not required
+S028,C5,Yes,Not required
+S028,D1,Yes,Not required
+S028,D2,Yes,Yes
+S028,D3,Yes,Yes
+S028,D4,Yes,Not required
+S028,D5,Yes,Not required
+S028,R1,Yes,Yes
+S028,R2,Yes,Yes
+S028,R3,Yes,Not required
+S028,R4,Yes,Not required
+S028,R5,Yes,Not required
+S028,F1,Yes,Yes
+S028,F2,Yes,Not required
+S028,F3,Yes,Yes
+S028,F4,Yes,Not required
+S028,G1,Yes,Not required
+S028,G2,Yes,Not required
+S028,G3,Partial,Yes
+S028,G4,Yes,Yes
+S028,G5,Yes,Not required
+S028,K1,Yes,Yes
+S028,K2,Yes,Not required
+S028,K3,Yes,Not required
+S028,K4,Yes,Yes
+S030,C1,Yes,Yes
+S030,C2,Yes,Not required
+S030,C3,Yes,Yes
+S030,C4,Yes,Not required
+S030,C5,Yes,Not required
+S030,D1,Yes,Not required
+S030,D2,Yes,Yes
+S030,D3,Yes,Yes
+S030,D4,Yes,Not required
+S030,D5,Yes,Not required
+S030,R1,Yes,Yes
+S030,R2,Yes,Yes
+S030,R3,Yes,Not required
+S030,R4,Yes,Not required
+S030,R5,Partial,Not required
+S030,F1,Yes,Yes
+S030,F2,Yes,Not required
+S030,F3,Yes,Yes
+S030,F4,Yes,Not required
+S030,G1,Yes,Not required
+S030,G2,Yes,Not required
+S030,G3,Yes,Yes
+S030,G4,Yes,Yes
+S030,G5,Yes,Not required
+S030,K1,Yes,Yes
+S030,K2,Yes,Not required
+S030,K3,Partial,Not required
+S030,K4,No,No
+S031,C1,Yes,Yes
+S031,C2,Yes,Not required
+S031,C4,Yes,Not required
+S031,D1,Yes,Not required
+S031,D2,Yes,Yes
+S031,R1,Yes,Yes
+S031,R2,Yes,Yes
+S031,F1,Yes,Yes
+S031,G1,Yes,Not required
+S031,G3,Yes,Yes
+S031,G4,Yes,Yes
+S031,K1,Yes,Yes
+S031,K4,Yes,Yes
+S032,C1,Partial,Yes
+S032,C2,Partial,Not required
+S032,C4,Yes,Not required
+S032,D1,Yes,Not required
+S032,D2,Yes,Yes
+S032,D3,No,No
+S032,R1,Yes,Yes
+S032,R2,Partial,No
+S032,F1,Yes,Yes
+S032,G1,Yes,Not required
+S032,G3,Yes,Yes
+S032,G4,Yes,Yes
+S032,K1,Partial,No
+S032,K4,Yes,Yes

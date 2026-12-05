@@ -1,0 +1,21 @@
+supplier_id,name,tier,overall,high_domains,escalate
+S004,Apex Trade Systems,1,High,2,True
+S006,Ledgerpoint Transfer Agency,1,High,1,True
+S010,Sentinel Cyber,1,High,1,True
+S009,RegReport Pro,2,High,1,True
+S011,PrintPost Documents,2,High,1,True
+S032,DocuSafe Archive,2,High,1,True
+S001,Stratus Cloud,1,Medium,0,False
+S002,Meridian Fund Services,1,Medium,0,False
+S003,Harbourline Custody,1,Medium,0,False
+S008,Northstar Payments,1,Low,0,False
+S013,Officeflow 365,1,Medium,0,False
+S015,DataVault Backup,1,Low,0,False
+S028,Nimbus Cloud,1,Low,0,False
+S030,IndexPoint,1,Medium,0,False
+S005,Ticker Data,2,Low,0,False
+S007,Clientview Portal,2,Low,0,False
+S012,Brightline CRM,2,Low,0,False
+S014,PayFlex HR,2,Low,0,False
+S016,Kestrel Risk Analytics,2,Low,0,False
+S031,Telnet Comms,2,Low,0,False
