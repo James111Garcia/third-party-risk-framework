@@ -4,9 +4,8 @@ An end-to-end third-party risk management (TPRM) framework for a fictional UK as
 
 > All suppliers, data and findings are **fictional**. I built this project to learn how third-party risk is managed in practice, from supplier tiering to board-level MI.
 
-**Live dashboard:** [link] · **Author:** James Garcia ([LinkedIn](https://linkedin.com/in/james111garcia))
+**Author:** James Garcia ([LinkedIn](https://linkedin.com/in/james111garcia))
 
-![Dashboard overview](docs/figures/dashboard_overview.png)
 
 ## What it covers
 
